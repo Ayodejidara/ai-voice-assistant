@@ -1,0 +1,7 @@
+
+azure-cognitiveservices-speech
+openai
+sounddevice
+numpy
+python-dotenv
+sounddevice
